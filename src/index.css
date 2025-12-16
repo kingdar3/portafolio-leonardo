@@ -1,0 +1,27 @@
+@import "tailwindcss";
+ul li button  {
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(90deg, #7c3aed, #22d3ee);
+  transform-origin: left;
+  z-index: 999;
+  transform: scaleX(0);
+
+  animation: scroll-progress linear;
+  animation-timeline: scroll();
+}
+@keyframes scroll-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
